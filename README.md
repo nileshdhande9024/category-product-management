@@ -1,9 +1,9 @@
 # Category-Product Management System
 
-## 📌 Description
+## Description
 This is a Spring Boot backend project demonstrating One-to-Many relationship between Category and Product.
 
-## 🚀 Features
+## Features
 - Create Category
 - Add Product to Category
 - Get Products by Category
@@ -12,26 +12,26 @@ This is a Spring Boot backend project demonstrating One-to-Many relationship bet
 - Delete Category
 - One-to-Many Relationship using JPA
 
-## 🛠️ Tech Stack
+## Tech Stack
 - Java
 - Spring Boot
 - Spring Data JPA
 - MySQL
 
-## 📂 API Endpoints
+## API Endpoints
 - POST /addcategory
 - GET /allcategory
 - DELETE /deletebycid
 - PUT /updatebyid
 - DELETE /deletebycid
 
-## 🗄️ Database
+## Database
 - MySQL (Workbench)
 - Tables: Category, Product
 
-## 🔗 Relationship
+## Relationship
 - One Category → Many Products
 - Mapped using @OneToMany and @ManyToOne
 
-## 📌 Author
+## Author
 - Nilesh Murari Dhande
